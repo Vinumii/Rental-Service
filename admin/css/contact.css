@@ -1,0 +1,144 @@
+        /* Contact Page Styles */
+        .contact-container {
+            padding: 30px;
+            background: #ffffff;
+            border-radius: 15px;
+            box-shadow: 0 5px 25px rgba(0, 0, 0, 0.08);
+            margin-bottom: 30px;
+        }
+        
+        .contact-page-title {
+            font-size: 2.8rem;
+            color: #2c3e50;
+            margin-bottom: 30px;
+            padding-bottom: 15px;
+            border-bottom: 3px solid #3498db;
+            display: inline-block;
+            font-weight: 700;
+        }
+        
+        .contact-panel {
+            border: none;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+        }
+        
+        .contact-panel-heading {
+            background: linear-gradient(135deg, #3498db, #2c3e50);
+            color: white;
+            padding: 18px 25px;
+            font-size: 1.8rem;
+            font-weight: 600;
+            border-radius: 12px 12px 0 0 !important;
+            border: none;
+        }
+        
+        .contact-panel-body {
+            padding: 25px;
+            background: #f9fbfd;
+        }
+        
+        /* Table styling */
+        .contact-table {
+            width: 100%;
+            border-collapse: separate;
+            border-spacing: 0;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 2px 15px rgba(0, 0, 0, 0.05);
+        }
+        
+        .contact-table thead tr {
+            background: linear-gradient(135deg, #2c3e50, #34495e);
+            color: white;
+        }
+        
+        .contact-table th {
+            padding: 16px 15px;
+            font-size: 1.5rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            border: none !important;
+            text-align: left;
+        }
+        
+        .contact-table td {
+            padding: 14px 15px;
+            vertical-align: middle;
+            border-top: 1px solid #edf2f7 !important;
+            font-size: 1.4rem;
+            background: white;
+        }
+        
+        .contact-table tbody tr {
+            transition: all 0.3s ease;
+        }
+        
+        .contact-table tbody tr:nth-child(even) {
+            background-color: #f8fafc;
+        }
+        
+        .contact-table tbody tr:hover {
+            background-color: #f1f8ff;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 10px rgba(52, 152, 219, 0.15);
+        }
+        
+        .contact-table td.message-cell {
+            max-width: 300px;
+            word-wrap: break-word;
+        }
+        
+        /* Status badges */
+        .status-badge {
+            display: inline-block;
+            padding: 6px 14px;
+            border-radius: 50px;
+            font-size: 1.3rem;
+            font-weight: 600;
+        }
+        
+        .status-new {
+            background: #fff8e1;
+            color: #ff9800;
+        }
+        
+        .status-read {
+            background: #e8f5e9;
+            color: #4caf50;
+        }
+        
+        /* Responsive adjustments */
+        @media (max-width: 1200px) {
+            .contact-table {
+                display: block;
+                overflow-x: auto;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .contact-container {
+                padding: 20px 15px;
+            }
+            
+            .contact-page-title {
+                font-size: 2.2rem;
+            }
+            
+            .contact-panel-heading {
+                font-size: 1.6rem;
+                padding: 15px;
+            }
+            
+            .contact-panel-body {
+                padding: 15px;
+            }
+            
+            .contact-table th, 
+            .contact-table td {
+                padding: 12px 10px;
+                font-size: 1.3rem;
+            }
+        }

@@ -1,0 +1,234 @@
+        /* Post Vehicle Page Styles - matches manage bookings design */
+        .post-vehicle {
+            padding: 30px;
+            background: #ffffff;
+            border-radius: 15px;
+            box-shadow: 0 5px 25px rgba(0, 0, 0, 0.08);
+            margin-bottom: 30px;
+        }
+        
+        .post-vehicle .page-title {
+            font-size: 2.8rem;
+            color: #2c3e50;
+            margin-bottom: 30px;
+            padding-bottom: 15px;
+            border-bottom: 3px solid #3498db;
+            display: inline-block;
+            font-weight: 700;
+        }
+        
+        .post-vehicle .panel {
+            border: none;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+        }
+        
+        .post-vehicle .panel-heading {
+            background: linear-gradient(135deg, #3498db, #2c3e50);
+            color: white;
+            padding: 18px 25px;
+            font-size: 1.8rem;
+            font-weight: 600;
+            border-radius: 12px 12px 0 0 !important;
+            border: none;
+        }
+        
+        .post-vehicle .panel-body {
+            padding: 25px;
+            background: #f9fbfd;
+        }
+        
+        .post-vehicle .form-group {
+            margin-bottom: 25px;
+        }
+        
+        .post-vehicle .form-control {
+            height: 45px;
+            border: 1px solid #e2e8f0;
+            border-radius: 8px;
+            padding: 10px 15px;
+            font-size: 1.5rem;
+            transition: all 0.3s;
+            box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.05);
+        }
+        
+        .post-vehicle .form-control:focus {
+            border-color: #3498db;
+            box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.05), 0 0 0 3px rgba(52, 152, 219, 0.15);
+        }
+        
+        .post-vehicle select.form-control {
+            background-position: right 15px center;
+        }
+        
+        .post-vehicle textarea.form-control {
+            height: auto;
+            min-height: 120px;
+        }
+        
+        .post-vehicle label.control-label {
+            font-size: 1.5rem;
+            font-weight: 600;
+            color: #2c3e50;
+            margin-bottom: 8px;
+            display: block;
+        }
+        
+        .post-vehicle .checkbox-inline {
+            display: inline-flex;
+            align-items: center;
+            margin-right: 20px;
+            margin-bottom: 15px;
+            font-size: 1.4rem;
+        }
+        
+        .post-vehicle .checkbox-inline input[type="checkbox"] {
+            width: 20px;
+            height: 20px;
+            margin-right: 8px;
+            border: 1px solid #cbd5e0;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+        
+        .post-vehicle .checkbox-inline input[type="checkbox"]:checked {
+            background-color: #3498db;
+            border-color: #3498db;
+        }
+        
+        .post-vehicle .checkbox-inline label {
+            margin-bottom: 0;
+            cursor: pointer;
+            color: #4a5568;
+        }
+        
+        .post-vehicle .btn {
+            padding: 12px 25px;
+            border-radius: 8px;
+            font-size: 1.6rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            transition: all 0.3s;
+            min-width: 120px;
+            margin: 20px 10px;
+            box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        .post-vehicle .btn-primary {
+            background: linear-gradient(135deg, #3498db, #2980b9);
+            border: none;
+            color: white;
+        }
+        
+        .post-vehicle .btn-primary:hover {
+            background: linear-gradient(135deg, #2980b9, #3498db);
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(52, 152, 219, 0.3);
+        }
+        
+        .post-vehicle .hr-dashed {
+            border-top: 1px dashed #cbd5e0;
+            margin: 25px 0;
+        }
+        
+        .post-vehicle .errorWrap {
+            padding: 15px;
+            margin: 0 0 25px 0;
+            background: #fff;
+            border-left: 4px solid #dd3d36;
+            border-radius: 0 8px 8px 0;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+            font-size: 1.5rem;
+        }
+        
+        .post-vehicle .succWrap {
+            padding: 15px;
+            margin: 0 0 25px 0;
+            background: #fff;
+            border-left: 4px solid #5cb85c;
+            border-radius: 0 8px 8px 0;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+            font-size: 1.5rem;
+        }
+        
+        .post-vehicle .file-upload {
+            background: #f8fafc;
+            border: 1px dashed #cbd5e0;
+            border-radius: 8px;
+            padding: 20px;
+            text-align: center;
+            margin-bottom: 15px;
+            transition: all 0.3s;
+        }
+        
+        .post-vehicle .file-upload:hover {
+            border-color: #3498db;
+            background: #edf7ff;
+        }
+        
+        .post-vehicle .file-upload label {
+            display: block;
+            margin-bottom: 10px;
+            font-weight: 600;
+            color: #2c3e50;
+            font-size: 1.5rem;
+        }
+        
+        .post-vehicle .file-upload input[type="file"] {
+            display: block;
+            margin: 0 auto;
+            font-size: 1.4rem;
+        }
+        
+        .post-vehicle small.text-muted {
+            display: block;
+            margin-top: 5px;
+            font-size: 1.3rem;
+            color: #718096;
+        }
+        
+        .post-vehicle h4 {
+            font-size: 1.8rem;
+            color: #2c3e50;
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #e2e8f0;
+            font-weight: 700;
+        }
+        
+        /* Responsive adjustments */
+        @media (max-width: 1200px) {
+            .post-vehicle {
+                padding: 25px;
+            }
+            
+            .post-vehicle .page-title {
+                font-size: 2.4rem;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .post-vehicle {
+                padding: 20px;
+            }
+            
+            .post-vehicle .page-title {
+                font-size: 2rem;
+            }
+            
+            .post-vehicle .panel-heading {
+                font-size: 1.6rem;
+                padding: 15px;
+            }
+            
+            .post-vehicle .panel-body {
+                padding: 20px;
+            }
+            
+            .post-vehicle .btn {
+                width: 100%;
+                margin: 10px 0;
+            }
+        }

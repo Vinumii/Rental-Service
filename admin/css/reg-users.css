@@ -1,0 +1,172 @@
+        .errorWrap {
+            padding: 10px;
+            margin: 0 0 20px 0;
+            background: #fff;
+            border-left: 4px solid #dd3d36;
+            -webkit-box-shadow: 0 1px 1px 0 rgba(0,0,0,.1);
+            box-shadow: 0 1px 1px 0 rgba(0,0,0,.1);
+        }
+        .succWrap {
+            padding: 10px;
+            margin: 0 0 20px 0;
+            background: #fff;
+            border-left: 4px solid #5cb85c;
+            -webkit-box-shadow: 0 1px 1px 0 rgba(0,0,0,.1);
+            box-shadow: 0 1px 1px 0 rgba(0,0,0,.1);
+        }
+        
+        /* New design for reg-users page */
+        .reg-users-page {
+            padding: 30px;
+            background: #ffffff;
+            border-radius: 15px;
+            box-shadow: 0 5px 25px rgba(0, 0, 0, 0.08);
+            margin-bottom: 30px;
+        }
+        
+        .reg-users-page .page-title {
+            font-size: 2.8rem;
+            color: #2c3e50;
+            margin-bottom: 30px;
+            padding-bottom: 15px;
+            border-bottom: 3px solid #3498db;
+            display: inline-block;
+            font-weight: 700;
+        }
+        
+        .reg-users-page .panel {
+            border: none;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+        }
+        
+        .reg-users-page .panel-heading {
+            background: linear-gradient(135deg, #3498db, #2c3e50);
+            color: white;
+            padding: 18px 25px;
+            font-size: 1.8rem;
+            font-weight: 600;
+            border-radius: 12px 12px 0 0 !important;
+            border: none;
+        }
+        
+        .reg-users-page .panel-body {
+            padding: 25px;
+            background: #f9fbfd;
+        }
+        
+        /* Table styling */
+        .reg-users-page #zctb {
+            border-collapse: separate;
+            border-spacing: 0;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 2px 15px rgba(0, 0, 0, 0.05);
+        }
+        
+        .reg-users-page #zctb thead tr {
+            background: linear-gradient(135deg, #2c3e50, #34495e);
+            color: white;
+        }
+        
+        .reg-users-page #zctb th {
+            padding: 16px 15px;
+            font-size: 1.5rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            border: none !important;
+        }
+        
+        .reg-users-page #zctb td {
+            padding: 14px 15px;
+            vertical-align: middle;
+            border-top: 1px solid #edf2f7 !important;
+            font-size: 1.4rem;
+        }
+        
+        .reg-users-page #zctb tbody tr {
+            transition: all 0.3s ease;
+            background: white;
+        }
+        
+        .reg-users-page #zctb tbody tr:nth-child(even) {
+            background-color: #f8fafc;
+        }
+        
+        .reg-users-page #zctb tbody tr:hover {
+            background-color: #f1f8ff;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 10px rgba(52, 152, 219, 0.15);
+        }
+        
+        .reg-users-page .email-cell {
+            color: #2980b9;
+            font-weight: 600;
+        }
+
+        .status-badge {
+            padding: 4px 8px;
+            border-radius: 4px;
+            font-weight: 600;
+            font-size: 1.2rem;
+        }
+        .status-active {
+            background-color: #d4edda;
+            color: #155724;
+        }
+        .status-blocked {
+            background-color: #f8d7da;
+            color: #721c24;
+        }
+        .action-btn {
+            padding: 6px 12px;
+            border-radius: 4px;
+            font-weight: 600;
+            display: inline-block;
+            text-align: center;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+        .block-btn {
+            background-color: #dc3545;
+            color: white;
+        }
+        .block-btn:hover {
+            background-color: #bd2130;
+        }
+        .unblock-btn {
+            background-color: #28a745;
+            color: white;
+        }
+        .unblock-btn:hover {
+            background-color: #218838;
+        }
+        
+        /* Responsive adjustments */
+        @media (max-width: 1200px) {
+            .reg-users-page #zctb {
+                display: block;
+                overflow-x: auto;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .reg-users-page {
+                padding: 20px 15px;
+            }
+            
+            .reg-users-page .page-title {
+                font-size: 2.2rem;
+            }
+            
+            .reg-users-page .panel-heading {
+                font-size: 1.6rem;
+                padding: 15px;
+            }
+            
+            .reg-users-page .panel-body {
+                padding: 15px;
+            }
+        }

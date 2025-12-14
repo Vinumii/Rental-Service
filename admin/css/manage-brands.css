@@ -1,0 +1,231 @@
+        /* Manage Brands Specific Styles */
+        .manage-brands {
+            padding: 30px;
+            background: #ffffff;
+            border-radius: 15px;
+            box-shadow: 0 5px 25px rgba(0, 0, 0, 0.08);
+            margin-bottom: 30px;
+        }
+        
+        .manage-brands .page-title {
+            font-size: 2.8rem;
+            color: #2c3e50;
+            margin-bottom: 30px;
+            padding-bottom: 15px;
+            border-bottom: 3px solid #3498db;
+            display: inline-block;
+            font-weight: 700;
+        }
+        
+        .manage-brands .panel {
+            border: none;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+        }
+        
+        .manage-brands .panel-heading {
+            background: linear-gradient(135deg, #3498db, #2c3e50);
+            color: white;
+            padding: 18px 25px;
+            font-size: 1.8rem;
+            font-weight: 600;
+            border-radius: 12px 12px 0 0 !important;
+            border: none;
+        }
+        
+        .manage-brands .panel-body {
+            padding: 25px;
+            background: #f9fbfd;
+        }
+        
+        /* Table styling */
+        .manage-brands #zctb {
+            border-collapse: separate;
+            border-spacing: 0;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 2px 15px rgba(0, 0, 0, 0.05);
+        }
+        
+        .manage-brands #zctb thead tr {
+            background: linear-gradient(135deg, #2c3e50, #34495e);
+            color: white;
+        }
+        
+        .manage-brands #zctb th {
+            padding: 16px 15px;
+            font-size: 1.5rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            border: none !important;
+        }
+        
+        .manage-brands #zctb td {
+            padding: 14px 15px;
+            vertical-align: middle;
+            border-top: 1px solid #edf2f7 !important;
+            font-size: 1.4rem;
+        }
+        
+        .manage-brands #zctb tbody tr {
+            transition: all 0.3s ease;
+            background: white;
+        }
+        
+        .manage-brands #zctb tbody tr:nth-child(even) {
+            background-color: #f8fafc;
+        }
+        
+        .manage-brands #zctb tbody tr:hover {
+            background-color: #f1f8ff;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 10px rgba(52, 152, 219, 0.15);
+        }
+        
+        /* Action buttons */
+        .manage-brands .action-buttons {
+            display: flex;
+            gap: 12px;
+        }
+        
+        .manage-brands .action-buttons a {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 36px;
+            height: 36px;
+            border-radius: 50%;
+            font-size: 1.6rem;
+            transition: all 0.3s;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        
+        .manage-brands .action-buttons a.edit-btn {
+            background: linear-gradient(135deg, #3498db, #2980b9);
+            color: white;
+        }
+        
+        .manage-brands .action-buttons a.delete-btn {
+            background: linear-gradient(135deg, #e74c3c, #c0392b);
+            color: white;
+        }
+        
+        .manage-brands .action-buttons a:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+
+        .driver-image {
+            width: 60px;
+            height: 60px;
+            object-fit: cover;
+            border-radius: 50%;
+            border: 2px solid var(--secondary-color);
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        
+        .no-image {
+            display: inline-block;
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            background-color: #e9ecef;
+            text-align: center;
+            line-height: 60px;
+            color: #6c757d;
+            font-size: 20px;
+        }
+        
+        .star-rating {
+            display: flex;
+            align-items: center;
+        }
+        
+        .stars {
+            display: inline-flex;
+            margin-right: 5px;
+        }
+        
+        .fa-star {
+            color: #ddd;
+            font-size: 16px;
+        }
+        
+        .fa-star.full {
+            color: gold;
+        }
+        
+        .fa-star.half {
+            position: relative;
+            color: #ddd;
+        }
+        
+        .fa-star.half::before {
+            content: "\f089";
+            position: absolute;
+            color: gold;
+            overflow: hidden;
+            width: 50%;
+        }
+        
+        .rating-value {
+            font-weight: bold;
+            color: var(--dark-color);
+            background: #f8f9fa;
+            padding: 2px 8px;
+            border-radius: 10px;
+            font-size: 14px;
+            margin-left: 5px;
+        }
+        
+        /* Responsive adjustments */
+        @media (max-width: 1200px) {
+            .manage-brands #zctb {
+                display: block;
+                overflow-x: auto;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .manage-brands {
+                padding: 20px 15px;
+            }
+            
+            .manage-brands .page-title {
+                font-size: 2.2rem;
+            }
+            
+            .manage-brands .panel-heading {
+                font-size: 1.6rem;
+                padding: 15px;
+            }
+            
+            .manage-brands .panel-body {
+                padding: 15px;
+            }
+        }
+        
+        /* Error/Success Messages */
+        .errorWrap {
+            padding: 12px 20px;
+            margin: 0 0 20px 0;
+            background: #fff;
+            border-left: 4px solid #dd3d36;
+            border-radius: 0 8px 8px 0;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            font-size: 1.4rem;
+            font-weight: 500;
+        }
+        
+        .succWrap {
+            padding: 12px 20px;
+            margin: 0 0 20px 0;
+            background: #fff;
+            border-left: 4px solid #5cb85c;
+            border-radius: 0 8px 8px 0;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            font-size: 1.4rem;
+            font-weight: 500;
+        }

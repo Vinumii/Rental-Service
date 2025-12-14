@@ -1,0 +1,222 @@
+        /* Existing styles */
+        .errorWrap {
+            padding: 10px;
+            margin: 0 0 20px 0;
+            background: #fff;
+            border-left: 4px solid #dd3d36;
+            -webkit-box-shadow: 0 1px 1px 0 rgba(0,0,0,.1);
+            box-shadow: 0 1px 1px 0 rgba(0,0,0,.1);
+        }
+        .succWrap {
+            padding: 10px;
+            margin: 0 0 20px 0;
+            background: #fff;
+            border-left: 4px solid #5cb85c;
+            -webkit-box-shadow: 0 1px 1px 0 rgba(0,0,0,.1);
+            box-shadow: 0 1px 1px 0 rgba(0,0,0,.1);
+        }
+        .documents-column a {
+            display: block;
+            margin-bottom: 5px;
+        }
+        
+        /* New design for manage-bookings */
+        .manage-bookings {
+            padding: 30px;
+            background: #ffffff;
+            border-radius: 15px;
+            box-shadow: 0 5px 25px rgba(0, 0, 0, 0.08);
+            margin-bottom: 30px;
+        }
+        
+        .manage-bookings .page-title {
+            font-size: 2.8rem;
+            color: #2c3e50;
+            margin-bottom: 30px;
+            padding-bottom: 15px;
+            border-bottom: 3px solid #3498db;
+            display: inline-block;
+            font-weight: 700;
+        }
+        
+        .manage-bookings .panel {
+            border: none;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+        }
+        
+        .manage-bookings .panel-heading {
+            background: linear-gradient(135deg, #3498db, #2c3e50);
+            color: white;
+            padding: 18px 25px;
+            font-size: 1.8rem;
+            font-weight: 600;
+            border-radius: 12px 12px 0 0 !important;
+            border: none;
+        }
+        
+        .manage-bookings .panel-body {
+            padding: 25px;
+            background: #f9fbfd;
+        }
+        
+        /* Table styling */
+        .manage-bookings #zctb {
+            border-collapse: separate;
+            border-spacing: 0;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 2px 15px rgba(0, 0, 0, 0.05);
+        }
+        
+        .manage-bookings #zctb thead tr {
+            background: linear-gradient(135deg, #2c3e50, #34495e);
+            color: white;
+        }
+        
+        .manage-bookings #zctb th {
+            padding: 16px 15px;
+            font-size: 1.5rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            border: none !important;
+        }
+        
+        .manage-bookings #zctb td {
+            padding: 14px 15px;
+            vertical-align: middle;
+            border-top: 1px solid #edf2f7 !important;
+            font-size: 1.4rem;
+        }
+        
+        .manage-bookings #zctb tbody tr {
+            transition: all 0.3s ease;
+            background: white;
+        }
+        
+        .manage-bookings #zctb tbody tr:nth-child(even) {
+            background-color: #f8fafc;
+        }
+        
+        .manage-bookings #zctb tbody tr:hover {
+            background-color: #f1f8ff;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 10px rgba(52, 152, 219, 0.15);
+        }
+        
+        /* Document links styling */
+        .manage-bookings .documents-column a {
+            display: inline-block;
+            background: #e8f4ff;
+            color: #2980b9;
+            padding: 6px 12px;
+            border-radius: 6px;
+            margin: 3px;
+            font-size: 1.3rem;
+            transition: all 0.3s;
+        }
+        
+        .manage-bookings .documents-column a:hover {
+            background: #3498db;
+            color: white;
+            text-decoration: none;
+            transform: translateY(-2px);
+        }
+        
+        /* Status badges */
+        .manage-bookings .status-badge {
+            display: inline-block;
+            padding: 6px 14px;
+            border-radius: 50px;
+            font-size: 1.3rem;
+            font-weight: 600;
+        }
+        
+        .manage-bookings .status-pending {
+            background: #fff8e1;
+            color: #ff9800;
+        }
+        
+        .manage-bookings .status-confirmed {
+            background: #e8f5e9;
+            color: #4caf50;
+        }
+        
+        .manage-bookings .status-cancelled {
+            background: #ffebee;
+            color: #f44336;
+        }
+        
+        /* Action buttons */
+        .manage-bookings .action-buttons .btn {
+            padding: 8px 15px;
+            border-radius: 6px;
+            font-size: 1.3rem;
+            font-weight: 600;
+            min-width: 90px;
+            margin: 3px 0;
+            transition: all 0.3s;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        
+        .manage-bookings .action-buttons .btn-success {
+            background: linear-gradient(to right, #27ae60, #2ecc71);
+            border: none;
+        }
+        
+        .manage-bookings .action-buttons .btn-danger {
+            background: linear-gradient(to right, #e74c3c, #c0392b);
+            border: none;
+        }
+        
+        .manage-bookings .action-buttons .btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+        
+        /* Invoice link */
+        .manage-bookings .invoice-link {
+            background: #e8f4ff;
+            color: #3498db;
+            padding: 8px 14px;
+            border-radius: 6px;
+            display: inline-block;
+            font-weight: 600;
+            transition: all 0.3s;
+        }
+        
+        .manage-bookings .invoice-link:hover {
+            background: #3498db;
+            color: white;
+            text-decoration: none;
+            transform: translateY(-2px);
+        }
+        
+        /* Responsive adjustments */
+        @media (max-width: 1200px) {
+            .manage-bookings #zctb {
+                display: block;
+                overflow-x: auto;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .manage-bookings {
+                padding: 20px 15px;
+            }
+            
+            .manage-bookings .page-title {
+                font-size: 2.2rem;
+            }
+            
+            .manage-bookings .panel-heading {
+                font-size: 1.6rem;
+                padding: 15px;
+            }
+            
+            .manage-bookings .panel-body {
+                padding: 15px;
+            }
+        }

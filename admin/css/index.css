@@ -1,0 +1,65 @@
+		.login {
+			position: relative;
+			min-height: 100vh;
+			background: url(../img/carr.jpg) center/cover no-repeat;
+			display: flex;
+			justify-content: center;
+			align-items: center;
+		}
+
+		.login::before {
+			content: "";
+			position: absolute;
+			top: 0;
+			left: 0;
+			width: 100%;
+			height: 100%;
+			background-color: rgba(0, 0, 0, 0.4);
+			z-index: 1;
+		}
+
+		.login-container {
+			position: relative;
+			z-index: 2;
+			background: #efefef;
+			padding: 50px;
+			border-radius: 15px;
+			box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+			max-width: 500px;
+			width: 100%;
+			text-align: center;
+		}
+
+		.login-container h3 {
+			font-size: 3.2rem;
+			color: #007dff;
+			margin-bottom: 30px;
+		}
+
+		.login-container input[type="text"],
+		.login-container input[type="password"] {
+			width: 100%;
+			padding: 12px 15px;
+			margin: 8px 0;
+			font-size: 1.6rem;
+			border: 2px solid #ddd;
+			border-radius: 8px;
+			background-color: #f9f9f9;
+		}
+
+		.login-container input[type="submit"] {
+			width: 100%;
+			padding: 12px;
+			margin-top: 20px;
+			font-size: 1.6rem;
+			background-color: #007dff;
+			color: white;
+			border: none;
+			border-radius: 8px;
+			cursor: pointer;
+			transition: background-color 0.3s;
+		}
+
+		.login-container input[type="submit"]:hover {
+			background-color: #000000;
+		}

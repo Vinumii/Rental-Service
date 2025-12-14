@@ -1,0 +1,727 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@200;300;400;600;700&display=swap');
+
+:root {
+    --green: #27ae60;
+    --red: #ca261b;
+    --blue: #007dff;
+    --black: #000000;
+    --white: #ffffff;
+    --pageclr: #f5f5f5;
+    --backgroundclr: #efefef;
+    --light-color: #777;
+    --box-shadow: 0 8px 24px rgba(0,0,0,.5);
+    --border: 3px solid var(--black);
+}
+
+* {
+    font-family: 'Nunito', sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    outline: none;
+    border: none;
+    transition: all .2s linear;
+}
+
+html {
+    font-size: 62.5%;
+    overflow-x: hidden;
+    scroll-padding-top: 88px;
+    scroll-behavior: smooth;
+}
+
+*::selection {
+    background-color: var(--blue);
+    color: var(--black);
+}
+
+.sub-heading{
+    text-align: center;
+    color:var(--blue);
+    font-size: 2rem;
+    padding-top: 1rem;
+}
+
+.heading{
+    text-align: center;
+    color:var(--black);
+    font-size: 3rem;
+    padding-bottom: 2rem;
+    text-transform: uppercase;
+}
+
+.btn,
+.delete-btn{
+    margin-top: 1rem;
+    display: inline-block;
+    font-size: 1.7rem;
+    color:#fff;
+    background: var(--blue);
+    border-radius: .5rem;
+    cursor: pointer;
+    padding:.8rem 3rem;
+    text-transform: capitalize;
+}
+
+.btn:hover,
+.delete-btn:hover{
+    background: var(--black);
+    color:var(--white);
+    letter-spacing: .1rem;
+}
+
+.btn-primary {
+    padding: 10px 20px;
+    background-color: #007dff;
+    color: #fff;
+    border-radius: 5px;
+    font-size: 1.6rem;
+}
+
+.btn-primary:hover{
+    background-color:var(--black);
+    color:var(--white);
+    letter-spacing: .1rem;
+}
+
+.delete-btn{
+    background-color: var(--red);
+    color:var(--white);
+}
+
+.disabled{
+    opacity: .5;
+    user-select: none;
+    pointer-events: none;
+}
+
+
+/* ---------------------------------- Header ---------------------------------- */
+
+.header{
+    position: sticky;
+    top:0; left:0; right:0;
+    z-index: 1000;
+    box-shadow: var(--box-shadow);
+    background: var(--white);
+    text-transform: capitalize;
+    border-radius: 1rem;
+    margin-bottom: 10px;
+    margin-top: 10px;
+}
+
+.logo img {
+    height: 60px;
+    margin-left: 20px;
+}
+
+/* Existing header styles */
+.header .flex {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0px 0; /* Add vertical padding */
+}
+
+.header .flex .navbar {
+    display: flex;
+    align-items: center;
+    height: 100%;
+    margin-bottom: 8px;
+    margin-top: 8px;
+}
+
+.header .flex .navbar a {
+    font-size: 24px;
+    color: var(--light-color);
+    margin: 0 16px;
+    padding: 12px 22px; /* Increased vertical padding */
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    height: 100%;
+}
+
+.header .flex .navbar a:hover{
+    color: var(--blue);
+}
+
+.header .flex .icons > *{
+    margin-left: 24px;
+    font-size: 35px;
+    color:var(--black);
+    cursor: pointer;
+}
+
+.header .flex .icons .fa-user{
+    margin-right: 10px;
+}
+
+.header .flex .icons > *:hover{
+    color: var(--blue);
+}
+
+#menu-btn{
+    display: none;
+}
+
+.header .flex .profile{
+    background-color: var(--white);
+    border:var(--border);
+    padding:18px;
+    text-align: center;
+    position: absolute;
+    top:82%; right:25px;
+    width: 280px;
+    display: none;
+    animation: fadeIn .2s linear;
+}
+
+.header .flex .profile.active{
+    display: inline-block;
+}
+
+.header .flex .profile .name{
+    font-size: 28px;
+    font-weight: bold;
+    color:var(--black);
+    margin-bottom: 8px;
+}
+
+@keyframes fadeIn {
+    0%{
+        transform: translateY(1rem);
+    }
+}
+
+/* ---------------------------------- Headrt End---------------------------------- */
+
+
+/* ---------------------------------- Notification Start---------------------------------- */
+.notification-panel {
+    position: absolute;
+    top: 100%;
+    right: 25px;
+    width: 350px;
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    z-index: 1000;
+    max-height: 400px;
+    overflow-y: auto;
+}
+
+.notification-header {
+    padding: 15px;
+    border-bottom: 1px solid #eee;
+    background: #f9f9f9;
+    border-radius: 8px 8px 0 0;
+}
+
+.notification-header h3 {
+    margin: 0;
+    font-size: 18px;
+    color: #333;
+}
+
+.notification-list {
+    padding: 10px;
+}
+
+.notification-item {
+    display: flex;
+    padding: 12px;
+    border-bottom: 1px solid #eee;
+    transition: background-color 0.3s;
+}
+
+.notification-item:last-child {
+    border-bottom: none;
+}
+
+.notification-item:hover {
+    background: #f5f5f5;
+}
+
+.notification-icon {
+    margin-right: 12px;
+    font-size: 20px;
+}
+
+.notification-icon .fa-check-circle {
+    color: #27ae60;
+}
+
+.notification-icon .fa-times-circle {
+    color: #e74c3c;
+}
+
+.notification-content {
+    flex: 1;
+}
+
+.notification-content p {
+    margin: 0 0 5px 0;
+    font-size: 14px;
+    color: #333;
+}
+
+.notification-content small {
+    color: #777;
+    font-size: 12px;
+}
+
+.notification-item.confirmed {
+    border-left: 3px solid #27ae60;
+}
+
+.notification-item.cancelled {
+    border-left: 3px solid #e74c3c;
+}
+
+.notification-item.empty {
+    text-align: center;
+    padding: 20px;
+    color: #777;
+}
+
+.notification-badge {
+    position: absolute;
+    top: -8px;
+    right: -8px;
+    background: #e74c3c;
+    color: white;
+    border-radius: 50%;
+    width: 20px;
+    height: 20px;
+    font-size: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#notification-btn {
+    position: relative;
+    margin-right: 15px;
+    cursor: pointer;
+}
+
+.notification-link {
+    display: block;
+    text-decoration: none;
+    color: inherit;
+}
+
+.notification-item.unread {
+    background-color: #f0f8ff;
+    border-left-width: 4px;
+}
+
+.notification-item.read {
+    background-color: #ffffff;
+}
+
+.booking-container {
+    scroll-margin-top: 100px;
+}
+/* ---------------------------------- Notification End---------------------------------- */
+
+
+/* ---------------------------------- login ---------------------------------- */
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 1002;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    background-color: rgba(0,0,0,0.4); /* Black w/ opacity */
+}
+
+.modal-content {
+    background-color: #fefefe;
+    margin: 15% auto; /* 15% from the top and centered */
+    padding: 20px;
+    border: 1px solid #888;
+    width: 80%; /* Could be more or less, depending on screen size */
+    max-width: 500px;
+    border-radius: 10px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.2);
+    position: relative;
+}
+
+.close-btn {
+    color: #aaa;
+    position: absolute;
+    top: 10px;
+    right: 15px;
+    font-size: 28px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.close-btn:hover,
+.close-btn:focus {
+    color: var(--black);
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.modal-content h2 {
+    font-size: 2.5rem;
+    color: var(--blue);
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.modal-content form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.modal-content input[type="email"],
+.modal-content input[type="password"],
+.modal-content input[type="text"],
+.modal-content textarea,
+.modal-content input[type="file"] {
+    padding: 10px;
+    font-size: 1.6rem;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    box-sizing: border-box;
+    width: 100%;
+}
+
+.modal-content input[type="submit"] {
+    background-color: var(--blue);
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1.8rem;
+    transition: background-color 0.3s ease;
+}
+
+.modal-content input[type="submit"]:hover {
+    background-color: var(--black);
+}
+
+.modal-content p {
+    text-align: center;
+    margin-top: 15px;
+    font-size: 1.4rem;
+}
+
+.modal-content p a {
+    color: var(--blue);
+    text-decoration: none;
+}
+
+.modal-content p a:hover {
+    text-decoration: underline;
+}
+
+.modal-content .error {
+    color: var(--red);
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+#register-modal .modal-content {
+    margin: 5% auto; /* Adjust top margin for register modal */
+}
+/* ---------------------------------- login End---------------------------------- */
+
+
+/* ---------------------------------- Registration ---------------------------------- */
+/* Styles for the registration form are now within the .modal-content for #register-modal */
+
+#register-modal .modal-content h2 {
+    font-size: 2.8rem; /* Slightly larger heading for register */
+    margin-bottom: 25px;
+}
+
+#register-modal .modal-content form {
+    gap: 12px; /* Slightly smaller gap for register form */
+}
+
+#register-modal .modal-content input[type="file"] {
+    padding: 8px;
+    border: 1px dashed #ccc;
+    background-color: #f9f9f9;
+}
+
+#register-modal .modal-content label[for="profilepic"] {
+    font-size: 1.4rem;
+    color: var(--light-color);
+    margin-bottom: 5px;
+    display: block;
+    text-align: left;
+}
+/* ---------------------------------- Registration End---------------------------------- */
+
+
+/* ---------------------------------- Back to Top Button ---------------------------------- */
+.back-top {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    z-index: 9999;
+    display: none;
+    transition: all 0.4s ease;
+}
+
+.back-top.active {
+    display: block;
+}
+
+.back-top a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background: #007dff;
+    color: #fff;
+    text-decoration: none;
+    box-shadow: 0 4px 20px rgba(0, 125, 255, 0.4);
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.back-top a:before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 50%;
+    transform: scale(0);
+    transition: all 0.3s ease;
+}
+
+.back-top a:hover:before {
+    transform: scale(1.5);
+    opacity: 0;
+}
+
+.back-top a:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 25px rgba(0, 125, 255, 0.6);
+    background: #0066cc;
+}
+
+.back-top i {
+    font-size: 24px;
+    position: relative;
+    z-index: 1;
+    transition: transform 0.3s ease;
+}
+
+.back-top a:hover i {
+    transform: translateY(-3px);
+}
+
+    .profile, .notification-panel {
+        display: none;
+        position: absolute;
+        top: 100%;
+        right: 0;
+        background-color: #fff;
+        border-radius: .5rem;
+        box-shadow: 0 .5rem 1rem rgba(0,0,0,.1);
+        padding: 1rem;
+        z-index: 1001; /* Ensure it's above other content */
+    }
+
+    .profile.active, .notification-panel.active {
+        display: block;
+    }
+
+    .modal {
+        display: none;
+        position: fixed;
+        z-index: 1002;
+        left: 0;
+        top: 0;
+        width: 100%;
+        height: 100%;
+        overflow: auto;
+        background-color: rgba(0,0,0,0.4); /* Black w/ opacity */
+    }
+
+    .modal-content {
+        background-color: #fefefe;
+        margin: 15% auto; /* 15% from the top and centered */
+        padding: 20px;
+        border: 1px solid #888;
+        width: 80%; /* Could be more or less, depending on screen size */
+        max-width: 500px;
+        border-radius: 10px;
+        box-shadow: 0 0 20px rgba(0,0,0,0.2);
+        position: relative;
+    }
+
+    .close-btn {
+        color: #aaa;
+        position: absolute;
+        top: 10px;
+        right: 15px;
+        font-size: 28px;
+        font-weight: bold;
+        cursor: pointer;
+    }
+
+    .close-btn:hover,
+    .close-btn:focus {
+        color: var(--black);
+        text-decoration: none;
+        cursor: pointer;
+    }
+
+    .modal-content h2 {
+        font-size: 2.5rem;
+        color: var(--blue);
+        margin-bottom: 20px;
+        text-align: center;
+    }
+
+    .modal-content form {
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .modal-content input[type="email"],
+    .modal-content input[type="password"],
+    .modal-content input[type="text"],
+    .modal-content textarea,
+    .modal-content input[type="file"] {
+        padding: 10px;
+        font-size: 1.6rem;
+        border-radius: 5px;
+        border: 1px solid #ccc;
+        box-sizing: border-box;
+        width: 100%;
+    }
+
+    .modal-content input[type="submit"] {
+        background-color: var(--blue);
+        color: white;
+        padding: 12px;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+        font-size: 1.8rem;
+        transition: background-color 0.3s ease;
+    }
+
+    .modal-content input[type="submit"]:hover {
+        background-color: var(--black);
+    }
+
+    .modal-content p {
+        text-align: center;
+        margin-top: 15px;
+        font-size: 1.4rem;
+    }
+
+    .modal-content p a {
+        color: var(--blue);
+        text-decoration: none;
+    }
+
+    .modal-content p a:hover {
+        text-decoration: underline;
+    }
+
+    .modal-content .error {
+        color: var(--red);
+        margin-bottom: 10px;
+        text-align: center;
+    }
+
+    #register-modal .modal-content {
+        margin: 5% auto; /* Adjust top margin for register modal */
+    }
+    #register-modal .modal-content h2 {
+        font-size: 2.8rem; /* Slightly larger heading for register */
+        margin-bottom: 25px;
+    }
+
+    #register-modal .modal-content form {
+        gap: 12px; /* Slightly smaller gap for register form */
+    }
+
+    #register-modal .modal-content input[type="file"] {
+        padding: 8px;
+        border: 1px dashed #ccc;
+        background-color: #f9f9f9;
+    }
+
+    #register-modal .modal-content label[for="profilepic"] {
+        font-size: 1.4rem;
+        color: var(--light-color);
+        margin-bottom: 5px;
+        display: block;
+        text-align: left;
+    }
+    
+/* Floating animation */
+@keyframes float {
+    0% { transform: translateY(0px); }
+    50% { transform: translateY(-10px); }
+    100% { transform: translateY(0px); }
+}
+
+.back-top a {
+    animation: float 3s ease-in-out infinite;
+}
+
+/* Tooltip effect */
+.back-top a::after {
+    content: 'Back to Top';
+    position: absolute;
+    top: -35px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #333;
+    color: #fff;
+    padding: 5px 10px;
+    border-radius: 4px;
+    font-size: 12px;
+    font-weight: 500;
+    white-space: nowrap;
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.3s ease;
+}
+
+.back-top a:hover::after {
+    opacity: 1;
+    visibility: visible;
+    top: -40px;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .back-top a {
+        width: 50px;
+        height: 50px;
+    }
+    .back-top {
+        bottom: 20px;
+        right: 20px;
+    }
+}

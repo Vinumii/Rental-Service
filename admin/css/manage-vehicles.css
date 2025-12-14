@@ -1,0 +1,195 @@
+/* manage-vehicles.css - Custom styles for manage-vehicles page */
+
+/* Main container */
+.manage-vehicles {
+    padding: 30px;
+    background: #ffffff;
+    border-radius: 15px;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.08);
+    margin-bottom: 30px;
+}
+
+/* Page title */
+.manage-vehicles .page-title {
+    font-size: 2.8rem;
+    color: #2c3e50;
+    margin-bottom: 30px;
+    padding-bottom: 15px;
+    border-bottom: 3px solid #3498db;
+    display: inline-block;
+    font-weight: 700;
+}
+
+/* Panel styling */
+.manage-vehicles .panel {
+    border: none;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+}
+
+.manage-vehicles .panel-heading {
+    background: linear-gradient(135deg, #3498db, #2c3e50);
+    color: white;
+    padding: 18px 25px;
+    font-size: 1.8rem;
+    font-weight: 600;
+    border-radius: 12px 12px 0 0 !important;
+    border: none;
+}
+
+.manage-vehicles .panel-body {
+    padding: 25px;
+    background: #f9fbfd;
+}
+
+/* Table styling */
+.manage-vehicles #zctb {
+    border-collapse: separate;
+    border-spacing: 0;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 2px 15px rgba(0, 0, 0, 0.05);
+    width: 100%;
+}
+
+.manage-vehicles #zctb thead tr {
+    background: linear-gradient(135deg, #2c3e50, #34495e);
+    color: white;
+}
+
+.manage-vehicles #zctb th {
+    padding: 16px 15px;
+    font-size: 1.5rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    border: none !important;
+    text-align: left;
+}
+
+.manage-vehicles #zctb td {
+    padding: 14px 15px;
+    vertical-align: middle;
+    border-top: 1px solid #edf2f7 !important;
+    font-size: 1.4rem;
+}
+
+.manage-vehicles #zctb tbody tr {
+    transition: all 0.3s ease;
+    background: white;
+}
+
+.manage-vehicles #zctb tbody tr:nth-child(even) {
+    background-color: #f8fafc;
+}
+
+.manage-vehicles #zctb tbody tr:hover {
+    background-color: #f1f8ff;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 10px rgba(52, 152, 219, 0.15);
+}
+
+/* Action buttons */
+.manage-vehicles .action-buttons {
+    display: flex;
+    gap: 10px;
+}
+
+.manage-vehicles .action-buttons a {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    padding: 8px 15px;
+    border-radius: 6px;
+    font-size: 1.3rem;
+    font-weight: 600;
+    transition: all 0.3s;
+    text-decoration: none;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.manage-vehicles .edit-btn {
+    background: linear-gradient(to right, #3498db, #2980b9);
+    color: white;
+    border: none;
+}
+
+.manage-vehicles .delete-btn {
+    background: linear-gradient(to right, #e74c3c, #c0392b);
+    color: white;
+    border: none;
+}
+
+.manage-vehicles .action-buttons a:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+/* Price styling */
+.manage-vehicles #zctb td:nth-child(4) {
+    font-weight: 700;
+    color: #27ae60;
+}
+
+/* Fuel type styling */
+.manage-vehicles #zctb td:nth-child(5) {
+    text-transform: capitalize;
+    font-weight: 600;
+    color: #2c3e50;
+}
+
+.errorWrap {
+    padding: 10px;
+    margin: 0 0 20px 0;
+    background: #fff;
+    border-left: 4px solid #dd3d36;
+    -webkit-box-shadow: 0 1px 1px 0 rgba(0,0,0,.1);
+    box-shadow: 0 1px 1px 0 rgba(0,0,0,.1);
+}
+
+.succWrap{
+    padding: 10px;
+    margin: 0 0 20px 0;
+    background: #fff;
+    border-left: 4px solid #5cb85c;
+    -webkit-box-shadow: 0 1px 1px 0 rgba(0,0,0,.1);
+    box-shadow: 0 1px 1px 0 rgba(0,0,0,.1);
+}
+
+/* Responsive adjustments */
+@media (max-width: 1200px) {
+    .manage-vehicles #zctb {
+        display: block;
+        overflow-x: auto;
+    }
+}
+
+@media (max-width: 768px) {
+    .manage-vehicles {
+        padding: 20px 15px;
+    }
+    
+    .manage-vehicles .page-title {
+        font-size: 2.2rem;
+    }
+    
+    .manage-vehicles .panel-heading {
+        font-size: 1.6rem;
+        padding: 15px;
+    }
+    
+    .manage-vehicles .panel-body {
+        padding: 15px;
+    }
+    
+    .manage-vehicles .action-buttons {
+        flex-direction: column;
+        gap: 5px;
+    }
+    
+    .manage-vehicles .action-buttons a {
+        width: 100%;
+        justify-content: center;
+    }
+}

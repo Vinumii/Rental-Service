@@ -1,0 +1,210 @@
+/* Page Header Styles */
+.page-header {
+    position: relative;
+    background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url('https://images.unsplash.com/photo-1503376780353-7e6692767b70?ixlib=rb-4.0.3&auto=format&fit=crop&w=1950&q=80') no-repeat center center;
+    background-size: cover;
+    padding: 100px 0;
+    text-align: center;
+    color: var(--white);
+    margin-bottom: 0;
+}
+
+.page-header_wrap {
+    position: relative;
+    z-index: 2;
+}
+
+.page-heading h1 {
+    font-size: 48px;
+    color: var(--white);
+    font-weight: 700;
+    margin-bottom: 15px;
+    text-shadow: 0 2px 4px rgba(0,0,0,0.3);
+}
+
+.coustom-breadcrumb {
+    display: inline-block;
+    padding: 0;
+    margin: 0;
+    list-style: none;
+    color: rgba(255,255,255,0.8);
+    font-size: 16px;
+}
+
+.coustom-breadcrumb li {
+    display: inline-block;
+}
+
+.coustom-breadcrumb li + li::before {
+    content: ">";
+    margin: 0 10px;
+    color: rgba(255,255,255,0.5);
+}
+
+.coustom-breadcrumb li a {
+    color: rgba(255,255,255,0.9);
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.coustom-breadcrumb li a:hover {
+    color: var(--white);
+    text-decoration: underline;
+}
+
+ /* Profile Layout */
+.profile-container {
+    display: flex;
+    gap: 60px;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 70px 0px;
+  }
+  
+  .profile-left {
+    width: 300px;
+    text-align: center;
+  }
+  
+  .dealer_info {
+    flex: 1;
+  }
+  
+  /* Profile Image */
+  .upload_user_logo img {
+    width: 250px;
+    height: 250px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid #fff;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.1);
+  }
+  
+  /* Booking Section */
+  .booking-section {
+    margin-top: 25px;
+  }
+  
+  .booking-title {
+    color: #2c3e50;
+    font-size: 2.1rem;
+    margin-bottom: 12px;
+  }
+  
+  .profile-action-btn {
+    background: #3b71fe;
+    color: white;
+    border: none;
+    padding: 10px 0px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    width: 40%;
+  }
+  
+  .profile-action-btn:hover {
+    background: #295cd6;
+    transform: translateY(-2px);
+  }
+  
+  /* Name and Update Button */
+  .name-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+  }
+  
+  .user-name {
+    font-weight: 700 !important;
+    margin: 0;
+    font-size: 3rem;
+    color: #1a365d;
+  }
+  
+  .update-button button{
+    background: #3b71fe;
+    color: white;
+    border: none;
+    padding: 12px 15px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 15px;
+    transition: all 0.3s ease;
+    width: 100%;
+  }
+
+  .user-email {
+    color: #3b71fe;
+    font-size: 2rem;
+    margin-bottom: 30px;
+  }
+  
+  /* User Details Card */
+  .user-details-card {
+    background: #ffffff;
+    border-radius: 12px;
+    padding: 40px;
+    width: 900px;
+    box-shadow: 0 4px 24px rgba(0,0,0,0.08);
+  }
+  
+  .details-title {
+    color: #1a365d;
+    font-size: 2.1rem;
+    margin-bottom: 25px;
+    padding-bottom: 15px;
+    border-bottom: 2px solid #e2e8f0;
+  }
+  
+  .details-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+  }
+  
+  .detail-item {
+    display: flex;
+    gap: 15px;
+  }
+  
+  .detail-label {
+    color: #4a5568;
+    font-weight: 600;
+    min-width: 120px;
+    font-size: 1.9rem;
+  }
+  
+  .detail-value {
+    color: #718096;
+    font-size: 1.8rem;
+    flex-grow: 1;
+  }
+  
+  /* Responsive Design */
+  @media (max-width: 768px) {
+    .profile-container {
+      flex-direction: column;
+      padding: 20px;
+    }
+    
+    .profile-left {
+      width: 100%;
+    }
+    
+    .details-grid {
+      grid-template-columns: 1fr;
+    }
+    
+    .name-row {
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 15px;
+    }
+    
+    .user-name {
+      font-size: 1.8rem;
+    }
+  }

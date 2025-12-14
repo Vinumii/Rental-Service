@@ -1,0 +1,267 @@
+        /* Edit Vehicle Page Styles - matches post-vehicle design */
+        .edit-vehicle-container {
+            padding: 30px;
+            background: #ffffff;
+            border-radius: 15px;
+            box-shadow: 0 5px 25px rgba(0, 0, 0, 0.08);
+            margin-bottom: 30px;
+        }
+        
+        .edit-vehicle-container .page-title {
+            font-size: 2.8rem;
+            color: #2c3e50;
+            margin-bottom: 30px;
+            padding-bottom: 15px;
+            border-bottom: 3px solid #3498db;
+            display: inline-block;
+            font-weight: 700;
+        }
+        
+        .edit-vehicle-container .panel {
+            border: none;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+        }
+        
+        .edit-vehicle-container .panel-heading {
+            background: linear-gradient(135deg, #3498db, #2c3e50);
+            color: white;
+            padding: 18px 25px;
+            font-size: 1.8rem;
+            font-weight: 600;
+            border-radius: 12px 12px 0 0 !important;
+            border: none;
+        }
+        
+        .edit-vehicle-container .panel-body {
+            padding: 25px;
+            background: #f9fbfd;
+        }
+        
+        .edit-vehicle-container .form-group {
+            margin-bottom: 25px;
+            display: flex;
+            flex-wrap: wrap;
+        }
+        
+        .edit-vehicle-container .form-control {
+            width: 100%;
+            height: 45px;
+            border: 1px solid #e2e8f0;
+            border-radius: 8px;
+            padding: 10px 15px;
+            font-size: 1.5rem;
+            transition: all 0.3s;
+            box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.05);
+        }
+        
+        .edit-vehicle-container .form-control:focus {
+            border-color: #3498db;
+            box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.05), 0 0 0 3px rgba(52, 152, 219, 0.15);
+        }
+        
+        .edit-vehicle-container select.form-control {
+            background-position: right 15px center;
+        }
+        
+        .edit-vehicle-container textarea.form-control {
+            height: auto;
+            min-height: 120px;
+        }
+        
+        .edit-vehicle-container label.control-label {
+            font-size: 1.5rem;
+            font-weight: 600;
+            color: #2c3e50;
+            margin-bottom: 8px;
+            display: block;
+            width: 100%;
+        }
+        
+        .edit-vehicle-container .checkbox-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+            margin-top: 10px;
+        }
+        
+        .edit-vehicle-container .checkbox-item {
+            display: flex;
+            align-items: center;
+            margin-bottom: 15px;
+            font-size: 1.4rem;
+            min-width: 200px;
+            flex: 1 1 200px;
+        }
+        
+        .edit-vehicle-container .checkbox-item input[type="checkbox"] {
+            width: 20px;
+            height: 20px;
+            margin-right: 8px;
+            border: 1px solid #cbd5e0;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+        
+        .edit-vehicle-container .checkbox-item input[type="checkbox"]:checked {
+            background-color: #3498db;
+            border-color: #3498db;
+        }
+        
+        .edit-vehicle-container .checkbox-item label {
+            margin-bottom: 0;
+            cursor: pointer;
+            color: #4a5568;
+        }
+        
+        .edit-vehicle-container .btn {
+            padding: 12px 25px;
+            border-radius: 8px;
+            font-size: 1.6rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            transition: all 0.3s;
+            min-width: 120px;
+            margin: 20px 10px;
+            box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+            background: linear-gradient(135deg, #3498db, #2980b9);
+            border: none;
+            color: white;
+            cursor: pointer;
+        }
+        
+        .edit-vehicle-container .btn:hover {
+            background: linear-gradient(135deg, #2980b9, #3498db);
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(52, 152, 219, 0.3);
+        }
+        
+        .edit-vehicle-container .hr-dashed {
+            border-top: 1px dashed #cbd5e0;
+            margin: 25px 0;
+            width: 100%;
+        }
+        
+        .edit-vehicle-container .errorWrap {
+            padding: 15px;
+            margin: 0 0 25px 0;
+            background: #fff;
+            border-left: 4px solid #dd3d36;
+            border-radius: 0 8px 8px 0;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+            font-size: 1.5rem;
+        }
+        
+        .edit-vehicle-container .succWrap {
+            padding: 15px;
+            margin: 0 0 25px 0;
+            background: #fff;
+            border-left: 4px solid #5cb85c;
+            border-radius: 0 8px 8px 0;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+            font-size: 1.5rem;
+        }
+        
+        .edit-vehicle-container .image-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            margin-top: 15px;
+        }
+        
+        .edit-vehicle-container .image-container {
+            flex: 1 1 300px;
+            background: #f8fafc;
+            border: 1px solid #e2e8f0;
+            border-radius: 8px;
+            padding: 20px;
+            text-align: center;
+            transition: all 0.3s;
+        }
+        
+        .edit-vehicle-container .image-container:hover {
+            border-color: #3498db;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+        }
+        
+        .edit-vehicle-container .image-container img {
+            max-width: 100%;
+            height: auto;
+            margin-bottom: 15px;
+            border-radius: 5px;
+            border: 1px solid #ddd;
+        }
+        
+        .edit-vehicle-container .image-container a {
+            display: inline-block;
+            color: #3498db;
+            font-weight: 600;
+            text-decoration: none;
+            font-size: 1.4rem;
+        }
+        
+        .edit-vehicle-container .image-container a:hover {
+            text-decoration: underline;
+        }
+        
+        .edit-vehicle-container .form-column {
+            flex: 1;
+            min-width: 300px;
+            padding: 0 15px;
+        }
+        
+        .edit-vehicle-container h4 {
+            font-size: 1.8rem;
+            color: #2c3e50;
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #e2e8f0;
+            font-weight: 700;
+            width: 100%;
+        }
+        
+        .edit-vehicle-container .required-star {
+            color: #e74c3c;
+            font-size: 1.3rem;
+        }
+        
+        /* Responsive adjustments */
+        @media (max-width: 1200px) {
+            .edit-vehicle-container {
+                padding: 25px;
+            }
+            
+            .edit-vehicle-container .page-title {
+                font-size: 2.4rem;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .edit-vehicle-container {
+                padding: 20px;
+            }
+            
+            .edit-vehicle-container .page-title {
+                font-size: 2rem;
+            }
+            
+            .edit-vehicle-container .panel-heading {
+                font-size: 1.6rem;
+                padding: 15px;
+            }
+            
+            .edit-vehicle-container .panel-body {
+                padding: 20px;
+            }
+            
+            .edit-vehicle-container .btn {
+                width: 100%;
+                margin: 10px 0;
+            }
+            
+            .edit-vehicle-container .form-column {
+                min-width: 100%;
+            }
+        }
