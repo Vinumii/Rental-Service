@@ -6,8 +6,5 @@
                         USER    username :vinumi@gmail.com
                                 password :123456
 
-                                username :isuru@gmail.com
-                                password :123456
-
                         ADMIN   username:admin
                                 password:admin123
